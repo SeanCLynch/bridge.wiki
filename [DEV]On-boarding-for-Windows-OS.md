@@ -1,7 +1,7 @@
 Expo.io XDE 
 - Download via https://docs.expo.io/versions/latest/introduction/installation
 - Create account
-- Download most recent version of Node
+- Download most recent version of Node via https://nodejs.org/en/
 - Restart Expo XDE client
 - Download Bridge repo
 - Unzip folder
