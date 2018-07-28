@@ -1,3 +1,10 @@
-Expo.io XDE download via https://docs.expo.io/versions/latest/introduction/installation
+Expo.io XDE 
+> Download via https://docs.expo.io/versions/latest/introduction/installation
 > Create account
-> 
+> Download most recent version of Node
+> Restart Expo XDE client
+> Download Bridge repo
+> Unzip folder
+> Run Expo XDE & Open Project (select bridge-master folder)
+> make sure you're on actual wifi network (aka not wayne state university)
+> voila 
